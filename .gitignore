@@ -1,0 +1,86 @@
+# Built application files
+*.apk
+*.aar
+*.aab
+*.ap_
+*.apks
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Android Studio generated files
+.gradle/
+build/
+.intermediates/
+.local.properties
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio captures folder
+captures/
+
+# IntelliJ IDEA artifacts
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# .ExternalToolBuilders
+*.externalToolBuilders/
+
+# Firebase
+.firebase/
+
+# Gradle
+.gradle/
+
+# Windows thumbnail cache
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Node.js (for Firebase Functions)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+functions/node_modules/
+functions/package-lock.json
+
+# VS Code
+.vscode/

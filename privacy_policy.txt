@@ -1,0 +1,86 @@
+Privacy Policy – GaminoReward (IT)
+
+Ultimo aggiornamento: OGGI
+
+1. Chi siamo
+GaminoReward è un’app per Android che offre contenuti a tema gaming e ricompense virtuali (XP, badge, temi). Contatti supporto: support@example.com
+
+2. Dati che raccogliamo
+- Account: email (obbligatoria per login), UID Firebase.
+- Preferenze: interessi gaming selezionati (Battle Royale, MOBA, Gacha, Casual).
+- Dati tecnici: log applicativi, crash (Crashlytics), metriche di utilizzo anonime/aggregate (Analytics), App Check/Play Integrity.
+- Nessun dato sensibile (salute, finanze, ecc.).
+
+3. Finalità e basi giuridiche
+- Erogazione del servizio: autenticazione, salvataggio profilo, leaderboard XP (contratto).
+- Sicurezza/antifrode: App Check, Play Integrity, rate limiting (interesse legittimo).
+- Analytics e miglioramento prodotto: previo consenso (GDPR, UMP CMP).
+
+4. Conservazione
+- Conserviamo i dati finché l’account è attivo o per il tempo necessario a finalità legittime. Puoi richiedere la cancellazione.
+
+5. Condivisione con terze parti
+- Fornitori: Google/Firebase (Auth, Firestore, Analytics, Crashlytics, UMP), Google Play Billing.
+- Non vendiamo dati a terzi. Trasferimenti extra-UE sotto SCC di Google.
+
+6. Diritti dell’utente (GDPR)
+- Accesso, rettifica, cancellazione, limitazione, portabilità, opposizione. Richieste a support@example.com
+
+7. Consenso e preferenze
+- Usiamo Google UMP per chiedere e gestire il consenso. Puoi modificare le scelte in qualsiasi momento.
+
+8. Minori
+- L’app è destinata a utenti 18+. È presente un age-gate.
+
+9. Sicurezza
+- Cifratura in transito (HTTPS), protezione con Security Rules, calcoli server-side per XP/leaderboard, App Check e Play Integrity.
+
+10. Abbonamenti Premium
+- Gestiti tramite Google Play Billing. Puoi annullare in qualsiasi momento dalla pagina Gestione abbonamenti di Google.
+
+11. Contatti
+- Email: support@example.com
+
+---
+Privacy Policy – GaminoReward (EN)
+
+Last updated: TODAY
+
+1. Who we are
+GaminoReward is an Android app that offers gaming-themed content and virtual rewards (XP, badges, themes). Support: support@example.com
+
+2. Data we collect
+- Account: email (required for login), Firebase UID.
+- Preferences: selected gaming interests (Battle Royale, MOBA, Gacha, Casual).
+- Technical data: app logs, crashes (Crashlytics), anonymous/aggregate usage metrics (Analytics), App Check/Play Integrity.
+- No sensitive categories.
+
+3. Purposes & legal bases
+- Service delivery: authentication, profile storage, XP leaderboard (contract).
+- Security/anti-fraud: App Check, Play Integrity, rate limiting (legitimate interest).
+- Analytics and product improvement: with consent (GDPR, UMP CMP).
+
+4. Retention
+- We retain data while the account is active or as required for legitimate purposes. You may request deletion.
+
+5. Sharing with third parties
+- Processors: Google/Firebase (Auth, Firestore, Analytics, Crashlytics, UMP), Google Play Billing.
+- No sale of data. Extra-EEA transfers under Google SCCs.
+
+6. Your rights (GDPR)
+- Access, rectification, erasure, restriction, portability, objection. Requests: support@example.com
+
+7. Consent and preferences
+- We use Google UMP to collect and manage consent. You can update choices anytime.
+
+8. Minors
+- The app is intended for 18+ users. An age-gate is present.
+
+9. Security
+- In-transit encryption (HTTPS), protection via Security Rules, server-side XP/leaderboard logic, App Check and Play Integrity.
+
+10. Premium subscriptions
+- Managed via Google Play Billing. You can cancel anytime from Google’s subscription management page.
+
+11. Contact
+- Email: support@example.com

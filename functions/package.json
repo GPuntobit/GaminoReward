@@ -1,0 +1,21 @@
+{
+  "name": "rewardgaming-functions",
+  "type": "module",
+  "private": true,
+  "engines": { "node": "20" },
+  "scripts": {
+    "build": "tsc -p .",
+    "serve": "firebase emulators:start --only functions,firestore",
+    "deploy": "firebase deploy --only functions,firestore:rules",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.5.0",
+    "firebase-functions": "^5.0.1",
+    "google-auth-library": "^9.14.1",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
